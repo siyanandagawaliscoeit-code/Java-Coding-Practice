@@ -1,2 +1,6 @@
 # Java-Coding-Practice
-My Java coding practice, problem-solving programs and placement preparation.
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, GitHub!");
+    }
+}
