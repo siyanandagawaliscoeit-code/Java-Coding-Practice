@@ -12,6 +12,12 @@ This repository contains Java programs developed while learning and practicing J
 - Division
 - Handles division by zero
 
+### 2. Student Management System
+- Add Student
+- View Students
+- Delete Student
+- Exit menu
+
 ## Technologies Used
 - Java
 - Object-Oriented Programming (OOP)
