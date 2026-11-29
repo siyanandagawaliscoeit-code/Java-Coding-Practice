@@ -30,6 +30,12 @@ This repository contains Java programs developed while learning and practicing J
 - Java Classes and Objects
 - Object-Oriented Programming (OOP)
 
+### 5. Library Management System
+- Add and View Books
+- Issue Books
+- Return Books
+- Java OOP and ArrayList
+
 ## Technologies Used
 - Java
 - Object-Oriented Programming (OOP)
