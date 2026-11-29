@@ -24,6 +24,12 @@ This repository contains Java programs developed while learning and practicing J
 - Withdraw Money
 - Input Validation
 
+### 4. Employee Management System
+- Employee ID and Name
+- Salary Management
+- Java Classes and Objects
+- Object-Oriented Programming (OOP)
+
 ## Technologies Used
 - Java
 - Object-Oriented Programming (OOP)
